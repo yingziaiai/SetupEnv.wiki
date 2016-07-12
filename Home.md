@@ -1,7 +1,9 @@
 Setup your develop env on MAC.
 
 Referred resources:
+
 1.http://www.cnblogs.com/zhanghaoh/p/3870010.html
+
 2.http://blog.csdn.net/azhou_hui/article/details/46636769
 
 MAC自带ＪＤＫ1.6
