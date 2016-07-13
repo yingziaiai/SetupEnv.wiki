@@ -57,6 +57,28 @@ Location:http://download.eclipse.org/technology/m2e/releases ,  (参考http://ww
 
 解压，打开eclipse property  下面有一个maven，修改User settings  选择解压的maven，修改maven下的repository， 这个就是本地仓库的地址，如果不修改就用默认的地址
 
+maven本地仓库.m2文件夹路径讲解：
+http://www.yoodb.com/article/display/1021
+Maven是一个项目管理工具，它包含了一个项目对象模型 (Project Object Model)，一组标准集合，一个项目生命周期(Project Lifecycle)，一个依赖管理系统(Dependency Management System)，和用来运行定义在生命周期阶段(phase)中插件(plugin)目标(goal)的逻辑。当你使用Maven的时候，你用一个明确定义的项目对象模型来描述你的项目，然后Maven可以应用横切的逻辑，这些逻辑来自一组共享的（或者自定义的）插件。
+基本的常用命令如下：
+
+mvn archetype：create 创建Maven项目
+mvn compile 编译源代码
+mvn deploy 发布项目
+mvn test-compile 编译测试源代码
+mvn test 运行应用程序中的单元测试
+mvn site 生成项目相关信息的网站
+mvn clean 清除项目目录中的生成结果
+mvn package 根据项目生成的jar
+mvn install 在本地Repository中安装jar
+mvn eclipse:eclipse 生成eclipse项目文件
+mvnjetty:run 启动jetty服务
+mvntomcat:run 启动tomcat服务
+mvn clean package -Dmaven.test.skip=true:清除以前的包后重新打包，跳过测试类
+
+http://blog.csdn.net/f_zongjian/article/details/24144803
+重新设置本地Repository的位置
+
 
 choose2:gradle
 
