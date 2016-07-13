@@ -86,6 +86,10 @@ gradle -version
 1. GRADLE_HOME路径可能不对；
 2. 没有执行source ~/.bash_profile
 
+Choose3: install the gradle plugin in eclipse:
+resources:
+http://www.cnblogs.com/yuefei/p/5145623.html
+
 part5: tomcat server--deployment continuously. 
 
 resources:
