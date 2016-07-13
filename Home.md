@@ -6,6 +6,13 @@ code management;-maven,git,redmine;jira;agile;nexus;
 deployment integration;
 plugins:-junit,jenkins,testNG, soapui.
 
+可以了解下mac下的配置文件
+http://www.cnblogs.com/goody9807/p/4187080.html
+
+./etc/profile 文件   全局共有配置，无论哪个用户登录，都会读取此文件
+/etc/bashrc    （一般在这个文件中添加系统级环境变量）全局（公有）配置，bash shell执行时，不管是何种方式，都会读取此文件。
+~/.bash_profile  （一般在这个文件中添加用户级环境变量）
+
 Referred resources:
 part1: install the JDK;
 
@@ -78,7 +85,7 @@ mvn clean package -Dmaven.test.skip=true:清除以前的包后重新打包，跳
 
 http://blog.csdn.net/f_zongjian/article/details/24144803
 重新设置本地Repository的位置
-
+cd /Users/yourname/Documents/MavenLib
 
 choose2:gradle
 
@@ -110,6 +117,10 @@ gradle -version
 如果提示没有gradle命令，则有可能是：
 1. GRADLE_HOME路径可能不对；
 2. 没有执行source ~/.bash_profile
+
+~/.gradle
+Mac系统默认下载到：/Users/(用户名)/.gradle/caches/modules-2/files-2.1
+Windows系统默认下载到：C:\Users\(用户名)\.gradle\caches\modules-2\files-2.1
 
 Choose3: install the gradle plugin in eclipse:
 resources:
