@@ -8,6 +8,7 @@ plugins:-junit,jenkins,testNG, soapui.
 
 可以了解下mac下的配置文件
 http://www.cnblogs.com/goody9807/p/4187080.html
+MAC 设置环境变量path的几种方法:http://www.cnblogs.com/shineqiujuan/p/4693404.html
 
 ./etc/profile 文件   全局共有配置，无论哪个用户登录，都会读取此文件
 /etc/bashrc    （一般在这个文件中添加系统级环境变量）全局（公有）配置，bash shell执行时，不管是何种方式，都会读取此文件。
@@ -121,6 +122,24 @@ gradle -version
 ~/.gradle
 Mac系统默认下载到：/Users/(用户名)/.gradle/caches/modules-2/files-2.1
 Windows系统默认下载到：C:\Users\(用户名)\.gradle\caches\modules-2\files-2.1
+
+和Maven类似，gradle导入依赖包也可以定义其作用的生命周期：
+
+compile：编译时必须。
+
+runtime：运行时必须，包括编译时。
+
+testCompile：测试编译时必须。
+
+testRuntime：测试运行时必须，包括编译时。
+
+注：此外配置依赖包，还可以模块化配置、导入list、配置是否传递等。还没细看。
+
+以上这些已经可以支撑平常的java或web项目开发了。接下来还有一个问题，项目开发时，经常会模块化开发，有时候有些jar可以复用，或者项目需要按不同版本（SNAPSHOT/RELEASE等）发布到Maven私服中，下面就说说如何发布项目到Maven私服等资源库中。
+
+
+原文链接：http://www.jianshu.com/p/6c02fa7640b6
+
 
 Choose3: install the gradle plugin in eclipse:
 resources:
