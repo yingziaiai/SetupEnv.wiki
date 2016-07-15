@@ -88,6 +88,8 @@ http://blog.csdn.net/f_zongjian/article/details/24144803
 重新设置本地Repository的位置
 cd /Users/yourname/Documents/MavenLib
 
+maven转为eclipse项目.classpath文件配置说明：http://www.micmiu.com/software/build/maven-eclipse-classpath-config/
+
 choose2:gradle
 
 resources:
