@@ -90,6 +90,10 @@ cd /Users/yourname/Documents/MavenLib
 
 maven转为eclipse项目.classpath文件配置说明：http://www.micmiu.com/software/build/maven-eclipse-classpath-config/
 
+Could not calculate build plan: Plugin org.apache.maven.plugins:maven-resources-plugin:2.6 or one of
+http://www.th7.cn/Program/java/201505/446531.shtml
+
+
 choose2:gradle
 
 resources:
@@ -173,3 +177,51 @@ sh startup.sh
 可以使用：http://localhost:8080
 - 停止tomcat
 sh shutdown.sh
+
+
+part6: install the jetty plugin
+
+
+part7: install mysql
+mac 自带mysql: /usr/local/mysql
+如果自己安装的话，选版本很重要，不然会一直报错：无法装载文件系统；选择 mysql-5.6.31-osx10.11-x86_64.dmg
+http://blog.mclaughlinsoftware.com/2011/02/10/mac-os-x-mysql-install/
+http://www.cnblogs.com/macro-cheng/archive/2011/10/25/mysql-001.html
+
+# Set the MySQL Home environment variable to point to the root directory of the MySQL installation.
+export MYSQL_HOME=/usr/local/mysql-5.5.18-osx10.6-x86_64
+ 
+# Add the /bin directory from the MYSQL_HOME location into your $PATH environment variable.
+export PATH=$PATH:$MYSQL_HOME/bin
+
+但还是有可能运行系统自带的失败：
+Can't connect to local MySQL server through socket '/tmp/mysql.sock' (2)
+/usr/local/mysql/bin/mysqld_safe
+
+测试是否成功安装：
+mysql -u root -p
+最开始默认密码是空；
+
+然后修改root用户密码及其使用：
+
+mysql -u root
+
+　　mysql> SET PASSWORD FOR 'root'@'localhost' = PASSWORD('newpass');
+
+http://blog.csdn.net/hj402555749/article/details/8532596
+以下是其他命令
+
+./mysqladmin -u root -p password 123             //更改root用户密码
+./mysql -uroot -p                 //root用户登录mysql
+以下是常见错误
+
+ERROR 1045 (28000): Access denied for user 'root'@'localhost' (using password: YES) 
+说明你的root权限不够，就可以参考上面的步骤设置权限
+
+Access denied; you need (at least one of) the SUPER privilege(s) for this operation
+说明你的root权限不够，就可以参考上面的步骤设置权限
+使用mysql:
+http://blog.sina.com.cn/s/blog_9ea3a4b70101ihl3.html
+执行script: 
+http://www.cnblogs.com/kenkofox/archive/2011/01/14/1935422.html
+ource F:\**.sql
