@@ -145,7 +145,7 @@ testRuntime：测试运行时必须，包括编译时。
 
 
 原文链接：http://www.jianshu.com/p/6c02fa7640b6
-
+http://www.cnblogs.com/CloudTeng/p/3417762.html
 
 Choose3: install the gradle plugin in eclipse:
 resources:
