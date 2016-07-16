@@ -103,7 +103,9 @@ http://blog.csdn.net/jpweb2013/article/details/39673329
 Java项目开发环境构建工具 Gradle 使用笔记(简单、基本)：http://yidwo.iteye.com/blog/1848990
 gradle入门系列：http://blog.jobbole.com/72558/
 Gradle之依赖管理：什么是依赖：http://www.jcodecraeer.com/a/anzhuokaifa/Android_Studio/2015/0129/2375.html
-
+gradle和ant等构建工具有什么核心优势？https://segmentfault.com/q/1010000003031813
+http://blog.csdn.net/maosidiaoxian/article/details/40109337
+Ant，Maven，Gradle 简单比较  http://blog.csdn.net/earbao/article/details/31391017
 
 首先，先download最新版本的gradle，网址如下：
 http://www.gradle.org/get-started
