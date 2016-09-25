@@ -10,3 +10,6 @@ http://www.cnblogs.com/aijianiula/p/3842581.html
 http://blog.csdn.net/ljfrocky/article/details/46280455
 
 安装hadoop 2.5.2版本：
+
+Hadoop三种安装模式:讲述这几种模式之间的区别
+http://blog.csdn.net/liumm0000/article/details/13408855
