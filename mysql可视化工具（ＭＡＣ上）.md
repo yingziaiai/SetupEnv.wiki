@@ -1,6 +1,8 @@
 就这次测试的机会，找到了一个比较好的在ＭＡＣ上的免费mysql可视化工具：
 http://blog.csdn.net/nextstudio/article/details/10152189
 
+mac上，dmg格式应用软件会安装在：Volumes/Sequel Pro 1.1.2
+
 不过这次也遇到了问题：
 1.关于mysql的一些基本使用语法以及在终端与在可视化界面上执行的方式的不同；
 2.常见mysql数据类型及其运算，尤其是date, datetime类型的插入运算等，如给出出生年月，计算年龄。
