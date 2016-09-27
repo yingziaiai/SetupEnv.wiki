@@ -14,3 +14,5 @@ $ sbin/yarn-daemon.sh start resourcemanager
 $ sbin/yarn-daemon.sh start nodemanager 
 
 那么在之前的三中搭建的环境下的运行原理流程图如上：
+
+http://192.168.2.104:19888/jobhistory/job/job_1474948460665_0001
