@@ -372,3 +372,117 @@ $ hadoop jar share/hadoop/mapreduce/hadoop-mapreduce-examples-2.5.2.jar wordcoun
 $ bin/hdfs dfs -cat /user/fupingTest1/mapreduce/output/part*
 
 
+第三种方式:
+step1: 修改yarn-env.sh, mapred-env.sh中的JAVA_HOME;
+step2: 修改配置文件yarn-site.xml
+<configuration>
+
+<!-- Site specific YARN configuration properties -->
+    <property>
+        <name>yarn.nodemanager.aux-services</name>
+        <value>mapreduce_shuffle</value>
+    </property>
+
+    <property>
+        <name>yarn.resourcemanager.hostname</name>
+        <value>localhost</value>
+    </property>
+
+</configuration>
+step3: 必要时修改slaves文件
+step4: 重命名：mapred-site.xml.template 为 mapred-site.xml，并修改其配置文件按官网
+<configuration>
+    <property>
+        <name>mapreduce.framework.name</name>
+        <value>yarn</value>
+    </property>
+</configuration>
+
+step5:
+$ sbin/yarn-daemon.sh start resourcemanager
+$ sbin/yarn-daemon.sh start nodemanager
+$ jps
+728 DataNode
+1310 ResourceManager
+681 NameNode
+1380 Jps
+1351 NodeManager
+
+这个时候可以通过http://localhost:8088/查看监控界面：
+step6: 运行测试
+先删除ＨＤＦＳ上的output文件
+$ bin/hdfs dfs -rm -R /user/fupingTest1/mapreduce/wordcount/output/
+$ hadoop jar share/hadoop/mapreduce/hadoop-mapreduce-examples-2.5.2.jar wordcount /user/fupingTest1/mapreduce/wordcount/input/ /user/fupingTest1/mapreduce/wordcount/output
+16/09/27 12:04:26 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+16/09/27 12:04:27 INFO client.RMProxy: Connecting to ResourceManager at localhost/127.0.0.1:8032
+16/09/27 12:04:28 INFO input.FileInputFormat: Total input paths to process : 1
+16/09/27 12:04:28 INFO mapreduce.JobSubmitter: number of splits:1
+16/09/27 12:04:29 INFO mapreduce.JobSubmitter: Submitting tokens for job: job_1474948460665_0001
+16/09/27 12:04:29 INFO impl.YarnClientImpl: Submitted application application_1474948460665_0001
+16/09/27 12:04:29 INFO mapreduce.Job: The url to track the job: http://192.168.2.104:8088/proxy/application_1474948460665_0001/
+16/09/27 12:04:29 INFO mapreduce.Job: Running job: job_1474948460665_0001
+16/09/27 12:04:41 INFO mapreduce.Job: Job job_1474948460665_0001 running in uber mode : false
+16/09/27 12:04:41 INFO mapreduce.Job:  map 0% reduce 0%
+16/09/27 12:04:49 INFO mapreduce.Job:  map 100% reduce 0%
+16/09/27 12:04:57 INFO mapreduce.Job:  map 100% reduce 100%
+16/09/27 12:04:57 INFO mapreduce.Job: Job job_1474948460665_0001 completed successfully
+16/09/27 12:04:57 INFO mapreduce.Job: Counters: 49
+	File System Counters
+		FILE: Number of bytes read=96
+		FILE: Number of bytes written=194667
+		FILE: Number of read operations=0
+		FILE: Number of large read operations=0
+		FILE: Number of write operations=0
+		HDFS: Number of bytes read=218
+		HDFS: Number of bytes written=66
+		HDFS: Number of read operations=6
+		HDFS: Number of large read operations=0
+		HDFS: Number of write operations=2
+	Job Counters 
+		Launched map tasks=1
+		Launched reduce tasks=1
+		Data-local map tasks=1
+		Total time spent by all maps in occupied slots (ms)=5868
+		Total time spent by all reduces in occupied slots (ms)=4361
+		Total time spent by all map tasks (ms)=5868
+		Total time spent by all reduce tasks (ms)=4361
+		Total vcore-seconds taken by all map tasks=5868
+		Total vcore-seconds taken by all reduce tasks=4361
+		Total megabyte-seconds taken by all map tasks=6008832
+		Total megabyte-seconds taken by all reduce tasks=4465664
+	Map-Reduce Framework
+		Map input records=5
+		Map output records=10
+		Map output bytes=120
+		Map output materialized bytes=96
+		Input split bytes=138
+		Combine input records=10
+		Combine output records=6
+		Reduce input groups=6
+		Reduce shuffle bytes=96
+		Reduce input records=6
+		Reduce output records=6
+		Spilled Records=12
+		Shuffled Maps =1
+		Failed Shuffles=0
+		Merged Map outputs=1
+		GC time elapsed (ms)=65
+		CPU time spent (ms)=0
+		Physical memory (bytes) snapshot=0
+		Virtual memory (bytes) snapshot=0
+		Total committed heap usage (bytes)=286785536
+	Shuffle Errors
+		BAD_ID=0
+		CONNECTION=0
+		IO_ERROR=0
+		WRONG_LENGTH=0
+		WRONG_MAP=0
+		WRONG_REDUCE=0
+	File Input Format Counters 
+		Bytes Read=80
+	File Output Format Counters 
+		Bytes Written=66
+
+在监控界面上可以看到关于job的信息
+application_1474948460665_0001
+
