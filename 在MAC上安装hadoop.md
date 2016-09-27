@@ -246,13 +246,14 @@ yarn	2
 
 第二种方式：
 按照官网上，
-step1:应在core-site.xml,hdfs-site.xml加上配置属性，不使用其默认的文件系统，而是在指定的配置位置格式化一个HDFS文件系统；
+# step1:
+应在core-site.xml,hdfs-site.xml加上配置属性，不使用其默认的文件系统，而是在指定的配置位置格式化一个HDFS文件系统；
 其实除了官网上所加的配置，还应修改一些core-default.xml的配置属性，如下：
-mkdir data
-cd data/
-mkdir tmp
-cd tmp/
-pwd
+$ mkdir data
+$ cd data/
+$ mkdir tmp
+$ cd tmp/
+$ pwd
 ［/Applications/Utilities/Develop/hadoop-2.5.2/data/tmp］
 <configuration>
     <property>
@@ -273,8 +274,10 @@ pwd
     </property>
 </configuration>
 
-step2:hdfs namenode -format
+# step2:
+$ hdfs namenode -format
 fuyingdeMacBook-Air:hadoop-2.5.2 fuying$ hdfs namenode -format
+
 16/09/27 10:39:17 INFO namenode.NameNode: STARTUP_MSG: 
 /************************************************************
 STARTUP_MSG: Starting NameNode
@@ -342,13 +345,18 @@ Formatting using clusterid: CID-4d1d3351-781f-4c21-a5a0-3f56f51d454a
 SHUTDOWN_MSG: Shutting down NameNode at fuyingdeMacBook-Air.local/192.168.2.104
 ************************************************************/
 
-step3: $ sbin/hadoop-daemon.sh start namenode
-step4: $ sbin/hadoop-daemon.sh start datanode
+step3: 
+$ sbin/hadoop-daemon.sh start namenode
+
+step4: 
+$ sbin/hadoop-daemon.sh start datanode
+
 $ jps
 $ ls -l logs
 $ hostname
 fuyingdeMacBook-Air.local
-[fuyingdeMacBook-Air:hadoop-2.5.2 fuying$ sbin/hadoop-daemon.sh start namenode
+
+
 starting namenode, logging to /Applications/Utilities/Develop/hadoop-2.5.2/logs/hadoop-fuying-namenode-fuyingdeMacBook-Air.local.out
 fuyingdeMacBook-Air:hadoop-2.5.2 fuying$ sbin/hadoop-daemon.sh start datanode
 starting datanode, logging to /Applications/Utilities/Develop/hadoop-2.5.2/logs/hadoop-fuying-datanode-fuyingdeMacBook-Air.local.out]
