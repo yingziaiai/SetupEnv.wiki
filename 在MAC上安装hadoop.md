@@ -42,28 +42,43 @@ The key's randomart image is:
 fuyingdeMacBook-Air:hadoop-2.5.2 fuying$ 
 
 在官网上讲述了三种安装模式：单机模式，伪分布模式，
-第一种最简单，只需要将安装文件解压放置在/Applications/Utilities/Develop/hadoop-2.5.2即可，
+第一种最简单，
+step1: 
+只需要将安装文件解压放置在/Applications/Utilities/Develop/hadoop-2.5.2即可，
 再去修改hadoop-env.sh中的JAVA_HOME。
 echo ${JAVA_HOME}
 
+step2:
 然后执行以下2个实例去验证：
+
 实例1 ：
   $ mkdir input
+
   $ cp etc/hadoop/*.xml input
+
   $ bin/hadoop jar share/hadoop/mapreduce/hadoop-mapreduce-examples-2.5.2.jar grep input output 'dfs[a-z.]+'
+
   $ cat output/*
+
 实例2 ：
-  $ mkdir wcinput
-cd wcinput/
-touch wc.input
-vi wc.input
+$ mkdir wcinput
+$ cd wcinput/
+$ touch wc.input
+$ vi wc.input
+
 hadoop yarn
+
 hadoop mapreduce
+
 hadoop hdfs
+
 yarn nodemanager
+
 hadoop recoucemanager
-cat wc.input 
-hadoop jar share/hadoop/mapreduce/hadoop-mapreduce-examples-2.5.2.jar wordcount wcinput wcoutput
+
+$ cat wc.input 
+
+$ hadoop jar share/hadoop/mapreduce/hadoop-mapreduce-examples-2.5.2.jar wordcount wcinput wcoutput
 
 16/09/27 10:25:26 INFO Configuration.deprecation: session.id is deprecated. Instead, use dfs.metrics.session-id
 16/09/27 10:25:26 INFO jvm.JvmMetrics: Initializing JVM Metrics with processName=JobTracker, sessionId=
