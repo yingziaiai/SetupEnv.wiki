@@ -246,7 +246,7 @@ yarn	2
 
 第二种方式：
 按照官网上，
-step1:应在core-site.xml加上配置属性，不使用其默认的文件系统，而是在指定的配置位置格式化一个HDFS文件系统；
+step1:应在core-site.xml,hdfs-site.xml加上配置属性，不使用其默认的文件系统，而是在指定的配置位置格式化一个HDFS文件系统；
 其实除了官网上所加的配置，还应修改一些core-default.xml的配置属性，如下：
 mkdir data
 cd data/
@@ -263,6 +263,13 @@ pwd
     <property>
         <name>hadoop.tmp.dir</name>
         <value>/Applications/Utilities/Develop/hadoop-2.5.2/data/tmp</value>
+    </property>
+</configuration>
+
+<configuration>
+    <property>
+        <name>dfs.replication</name>
+        <value>1</value>
     </property>
 </configuration>
 
