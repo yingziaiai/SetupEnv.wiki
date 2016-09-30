@@ -509,3 +509,10 @@ $ hadoop jar share/hadoop/mapreduce/hadoop-mapreduce-examples-2.5.2.jar wordcoun
 在监控界面上可以看到关于job的信息
 application_1474948460665_0001
 
+
+完全分布式：
+http://blog.csdn.net/bluecom24/article/details/39593793
+ssh username@ip
+http://blog.csdn.net/jymn_chen/article/details/39931469
+http://blog.csdn.net/wk51920/article/details/51686038
+
