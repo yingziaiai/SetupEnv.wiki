@@ -7,3 +7,10 @@ http://zhidao.baidu.com/question/687378550522353564.html?fr=iks&word=java+%CE%C4
 创建文件
 http://zhidao.baidu.com/question/414478932.html?loc_ans=1013802248
 http://blog.csdn.net/qiaqia609/article/details/11048339
+
+
+IO操作
+书本《深入Java Web》
+http://blog.csdn.net/jzhf2012/article/details/8458812
+ Java IO：基于字节的IO操作
+http://blog.csdn.net/allen215902/article/details/50682686
