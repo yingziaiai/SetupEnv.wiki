@@ -516,3 +516,134 @@ ssh username@ip
 http://blog.csdn.net/jymn_chen/article/details/39931469
 http://blog.csdn.net/wk51920/article/details/51686038
 
+在实际的操作过程中会一步步遇到如下问题：
+第一点需要找到虚拟机：
+这里选用的三台分布式分别是：
+mac以及两台安装在ubuntukylin 14.04上的两个ubuntu系统；
+为方便使用更改ip地址及主机名：
+hostname查看主机名
+ubuntu上：sudo vi /etc/hostname
+          sudo vi /etc/hosts
+
+127.0.0.1	localhost
+10.211.55.3 ubuntu1
+192.168.2.105 ** mac
+10.211.55.4 ubuntu2
+
+
+其中常见的vi编辑命令：http://www.cnblogs.com/sophine/archive/2012/04/26/2471188.html
+光标移动；
+
+当我们按ESC进入Command模式后，我们可以用下面的一些键位来移动光标；
+
+j 向下移动一行；
+k 向上移动一行；
+
+h 向左移动一个字符；
+l 向右移动一个字符；
+
+插入模式（文本的插入）；
+
+i  在光标之前插入；
+a  在光标之后插入；
+
+I 在光标所在行的行首插入；
+A  在光标所在行的行末插入；
+
+o  在光标所在的行的上面插入一行；
+O  在光标所在的行的下面插入一行；
+
+s  删除光标后的一个字符，然后进入插入模式；
+S  删除光标所在的行，然后进入插入模式；
+
+文本内容的删除操作；
+
+x 一个字符；
+#x 删除几个字符，#表示数字，比如3x；
+dw 删除一个单词；
+#dw 删除几个单词，#用数字表示，比如3dw表示删除三个单词；
+dd 删除一行；
+#dd 删除多个行，#代表数字，比如3dd 表示删除光标行及光标的下两行；
+d$ 删除光标到行尾的内容；
+
+J 清除光标所处的行与上一行之间的空格，把光标行和上一行接在一起；
+
+u  撤消修改或删除操作；
+
+按ESC键返回Command（命令）模式，然后按u键来撤消删除以前的删除或修改；如果您想撤消多个以前的修改或删除操作，请按多按几次u。这和Word的撤消操作没有太大的区别；
+
+
+step2: 安装ＪＤＫ：
+http://www.cnblogs.com/savagemorgan/p/3650926.html
+编辑 .bashrc 文件。
+
+在终端输入如下命令：
+
+vi ~/.bashrc
+在该文件的末尾，加上以上几行代码：
+
+export JAVA_HOME=/opt/Java/jdk/jdk1.7
+export CLASSPATH=${JAVA_HOME}/lib
+export PATH=${JAVA_HOME}/bin:$PATH
+ 
+
+为了让更改立即生效，请在终端执行如下命令：
+
+source ~/.bashrc
+
+
+全部选用的JDK1.7
+想从一台机拷贝到另一台机：http://www.cnblogs.com/jiangyao/archive/2011/01/26/1945570.html
+scp file user@ubuntu:path
+想用免密码，所以使用ssh
+mac上：http://blog.csdn.net/jymn_chen/article/details/39931469
+但ubuntu上要安装：http://blog.csdn.net/bluecom24/article/details/39593793
+sudo apt-get install openssh-client=1:6.6p1-2ubuntu1   
+sudo apt-get install openssh-server
+
+然后配置免密码登录：http://blog.csdn.net/wk51920/article/details/51686038
+
+但由于一开始设置的三台机的登录名不一样，所以配的时候还遇到了一直要带用户名@主机的情况：
+http://blog.csdn.net/tragedyxd/article/details/46284949
+常用如下几个：
+rm -d 目录名              #删除一个空目录
+rmdir 目录名              #删除一个空目录
+rm -r 目录名              #删除一个非空目录
+rm 文件名                  #删除文件
+
+修改本地登陆用户的 ~/.ssh/config 文件，如果木有的话就自个儿建一个吧，内容如下：
+
+Host theoden
+    user liluo
+Host fili
+    user liluo
+Host hostname
+    user name
+
+
+ 1. 产生秘钥：
+
+ssh-keygen -t dsa -P '' -f ~/.ssh/id_dsa
+
+此时会在~/.ssh文件夹下出现如下两个文件：id_dsa    id_dsa.pub
+
+2. 导入authorized_keys：
+
+cat ~/.ssh/id_dsa.pub >> ~/.ssh/authorized_keys
+#保证authorized_keys的chmod为600
+
+3. 测试是否安装成功：
+
+#查看是否有sshd进程
+ps -e | grep ssh
+#尝试登录本地
+ssh localhost
+
+4. 远程无密码登陆：
+
+#进入master的.ssh目录
+scp authorized_keys wk51920@node1:~/.ssh/authorized_keys_master
+#wk51920是我目前在node1虚拟机上登录系统的用户名，建议三个系统使用相同的用户名
+#进入node1、node2的.ssh目录
+cat authorized_keys_master  >>  authorized_keys
+
