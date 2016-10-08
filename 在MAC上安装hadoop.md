@@ -647,3 +647,7 @@ scp authorized_keys wk51920@node1:~/.ssh/authorized_keys_master
 #进入node1、node2的.ssh目录
 cat authorized_keys_master  >>  authorized_keys
 
+
+可能遇到的问题：
+http://blog.csdn.net/zhangt85/article/details/42078347
+
