@@ -1,3 +1,10 @@
+http://blog.csdn.net/liyaohhh/article/details/50678135
+ hive入门们学习：orcFile和parquet存储格式简介
+http://blog.selfup.cn/1510.html
+Sqoop2初步使用感受
+
+
+
 java.lang.UnsatisfiedLinkError: no snappyjava in java.library.path Error
 http://crunchify.com/how-to-fix-java-lang-unsatisfiedlinkerror-no-snappyjava-in-java-library-path-error/
 http://blog.csdn.net/stark_summer/article/details/47361603
