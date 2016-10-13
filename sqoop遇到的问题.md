@@ -127,4 +127,37 @@ https://github.com/mehikmat/hadoop-install/blob/cdh5/native-libs/native.tar.gz
 
 
 
+又一个问题：
+bin/sqoop import --connect jdbc:mysql://localhost:3306/test --username root --password woshiwo --table my_user --target-dir /user/fuying/sqoop/imp_my_user_direct --num-mappers 1 --direct --delete-target-dir
+
+运行--direct参数时会出现：
+2016-10-13 22:40:40,216 WARN [main] org.apache.hadoop.mapred.YarnChild: Exception running child : java.io.IOException: Cannot run program "mysqldump": error=2, No such file or directory
+	at java.lang.ProcessBuilder.start(ProcessBuilder.java:1047)
+	at java.lang.Runtime.exec(Runtime.java:617)
+	at java.lang.Runtime.exec(Runtime.java:485)
+	at org.apache.sqoop.mapreduce.MySQLDumpMapper.map(MySQLDumpMapper.java:405)
+	at org.apache.sqoop.mapreduce.MySQLDumpMapper.map(MySQLDumpMapper.java:49)
+	at org.apache.hadoop.mapreduce.Mapper.run(Mapper.java:145)
+	at org.apache.hadoop.mapred.MapTask.runNewMapper(MapTask.java:784)
+	at org.apache.hadoop.mapred.MapTask.run(MapTask.java:341)
+	at org.apache.hadoop.mapred.YarnChild$2.run(YarnChild.java:168)
+	at java.security.AccessController.doPrivileged(Native Method)
+	at javax.security.auth.Subject.doAs(Subject.java:415)
+	at org.apache.hadoop.security.UserGroupInformation.doAs(UserGroupInformation.java:1642)
+	at org.apache.hadoop.mapred.YarnChild.main(YarnChild.java:163)
+Caused by: java.io.IOException: error=2, No such file or directory
+	at java.lang.UNIXProcess.forkAndExec(Native Method)
+	at java.lang.UNIXProcess.<init>(UNIXProcess.java:185)
+	at java.lang.ProcessImpl.start(ProcessImpl.java:130)
+	at java.lang.ProcessBuilder.start(ProcessBuilder.java:1028)
+	... 12 more
+
+http://www.server110.com/mysql/201402/5659.html
+mysqldump使用法
+http://www.cnblogs.com/JiangLe/p/5682795.html
+http://blog.csdn.net/joomlaer/article/details/9171203
+
+
+
+
 
