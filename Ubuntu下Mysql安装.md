@@ -114,4 +114,8 @@ sudo /etc/init.d/mysql restart
 
 
 
+http://www.tuicool.com/articles/2EfM7f
+
+
+
 
