@@ -1,0 +1,14 @@
+创建桌面启动图标
+sudo apt-get install gnome-panel
+cd ~/.local/share/applications/
+gnome-desktop-item-edit . --create-new
+
+设置完毕后，~/.local/share/applications/下会生成以desktop为后辍的文件。
+这时你在搜索栏中就可以找的到idea，之后把图标直接拉到启动器栏就可以了。
+
+
+十大Intellij IDEA快捷键 
+http://blog.csdn.net/dc_726/article/details/42784275
+
+http://lavasoft.blog.51cto.com/62575/97730/
+
