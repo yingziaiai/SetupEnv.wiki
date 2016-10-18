@@ -28,3 +28,8 @@ sudo chmod -（代表类型）×××（所有者）×××（组用户）×××�
 
 
 
+
+http://www.linuxdiyf.com/linux/17355.html
+ubuntu 14.04中打开telnet服务步骤
+
+
