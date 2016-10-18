@@ -12,3 +12,12 @@ http://blog.csdn.net/dc_726/article/details/42784275
 
 http://lavasoft.blog.51cto.com/62575/97730/
 
+安装Maven
+http://www.cnblogs.com/yunwuzhan/p/5900311.html
+
+https://my.oschina.net/henghanan/blog/202334
+
+创建Maven项目 
+https://my.oschina.net/henghanan/blog/202344
+
+
