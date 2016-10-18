@@ -76,4 +76,28 @@ rpm：However assuming you know what you are doing...
 	/bin/sh 被 MySQL-server-5.6.34-1.el6.x86_64 需要。。。
 
 
+类别2: sudo apt-get install mysql-server mysql-client
+
+但其实安装的是5.5.3版本的，所以需要删除
+
+http://www.jbxue.com/db/14719.html
+
+1，删除mysql
+
+sudo apt-get autoremove --purge mysql-server-5.5
+
+sudo apt-get remove mysql-common
+
+2，清理残留安装软件
+ 
+
+dpkg -l |grep ^rc|awk '{print $2}' |sudo xargs dpkg -P 
+
+3，清除数据库旧数据
+清除旧数据
+
+注意，mysql数据库信息都存放在datadir目录下，直接删除该目录即可。
+
+
+
 
