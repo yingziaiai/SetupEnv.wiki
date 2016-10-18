@@ -21,3 +21,13 @@ https://my.oschina.net/henghanan/blog/202334
 https://my.oschina.net/henghanan/blog/202344
 
 
+ idea 插件的使用 进阶篇(个人收集使用中的) 
+http://blog.csdn.net/sunny243788557/article/details/52325444
+
+http://www.blogjava.net/rockblue1988/archive/2014/10/25/418994.html
+
+https://my.oschina.net/lujianing/blog/177042
+
+https://my.oschina.net/huangyong/blog/175363
+
+
