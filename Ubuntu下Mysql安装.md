@@ -96,7 +96,21 @@ dpkg -l |grep ^rc|awk '{print $2}' |sudo xargs dpkg -P
 3，清除数据库旧数据
 清除旧数据
 
-注意，mysql数据库信息都存放在datadir目录下，直接删除该目录即可。
+4. 检查是否在运行
+
+http://www.cnblogs.com/linjiqin/archive/2013/03/04/2942497.html
+
+检查Mysql是否正在运行
+
+sudo netstat -tap | grep mysql
+当您运行该命令时，您可以看到类似下面的行：
+
+root@ubuntu:~# sudo netstat -tap | grep mysql
+tcp        0      0 localhost.localdo:mysql *:*                     LISTEN   
+870/mysqld 
+如果服务器不能正常运行，您可以通过下列命令启动它：
+
+sudo /etc/init.d/mysql restart
 
 
 
