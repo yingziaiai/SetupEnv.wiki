@@ -62,3 +62,18 @@ useradd -g mysql mysql
 允许远程登录
 
 
+安装过程中出现的错误种类：
+类型1:
+
+http://blog.chinaunix.net/uid-28384295-id-3447441.html
+
+sudo rpm -ivh MySQL-server-5.6.34-1.el6.x86_64.rpm 
+[sudo] password for fuying: 
+rpm：RPM should not be used directly install RPM packages, use Alien instead!
+rpm：However assuming you know what you are doing...
+警告： MySQL-server-5.6.34-1.el6.x86_64.rpm: 头 V3 DSA/SHA1 Signature, 密钥 ID 5072e1f5: NOKEY
+错误： 依赖检测失败：
+	/bin/sh 被 MySQL-server-5.6.34-1.el6.x86_64 需要。。。
+
+
+
