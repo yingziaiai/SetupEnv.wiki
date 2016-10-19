@@ -1,3 +1,8 @@
+最后按如下成功：
+http://liyonghui160com.iteye.com/blog/2175936
+http://blog.csdn.net/cougar0709/article/details/6362894
+
+
 mysql版本基本有三种类型：deb, tar.gz. rpm
 
 uname -a
