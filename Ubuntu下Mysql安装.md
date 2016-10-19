@@ -118,40 +118,142 @@ http://www.tuicool.com/articles/2EfM7f
 
 
 
+fuying@ubuntu2:/opt/JAVA/MYSQL$ rpm -qa | grep -i mysql
+MySQL-server-5.6.34-1.linux_glibc2.5.x86_64
+fuying@ubuntu2:/opt/JAVA/MYSQL$ service mysql start
+Starting MySQL
+.touch: 无法创建"/var/lib/mysql/ubuntu2.err": 权限不够
+chmod: 无法访问"/var/lib/mysql/ubuntu2.err": 没有那个文件或目录
+/usr/bin/mysqld_safe: 129: /usr/bin/mysqld_safe: cannot create /var/lib/mysql/ubuntu2.err: Permission denied
+/usr/bin/mysqld_safe: 1: eval: cannot create /var/lib/mysql/ubuntu2.err: Permission denied
+touch: 无法创建"/var/lib/mysql/ubuntu2.err": 权限不够
+chown: 无法访问"/var/lib/mysql/ubuntu2.err": 没有那个文件或目录
+chmod: 无法访问"/var/lib/mysql/ubuntu2.err": 没有那个文件或目录
+/usr/bin/mysqld_safe: 129: /usr/bin/mysqld_safe: cannot create /var/lib/mysql/ubuntu2.err: Permission denied
+ * The server quit without updating PID file (/var/lib/mysql/ubuntu2.pid).
 
 
-A RANDOM PASSWORD HAS BEEN SET FOR THE MySQL root USER !
-You will find that password in '/home/fuying/.mysql_secret'.
 
-You must change that password on your first connect,
-no other statement but 'SET PASSWORD' will be accepted.
-See the manual for the semantics of the 'password expired' flag.
 
-Also, the account for the anonymous user has been removed.
 
-In addition, you can run:
+fuying@ubuntu2:/usr/bin$ service mysql status
+ * MySQL is not running
+fuying@ubuntu2:/usr/bin$ /etc/init.d/mysql start
+Starting MySQL
+.touch: 无法创建"/var/lib/mysql/ubuntu2.err": 权限不够
+chmod: 无法访问"/var/lib/mysql/ubuntu2.err": 没有那个文件或目录
+/usr/bin/mysqld_safe: 129: /usr/bin/mysqld_safe: cannot create /var/lib/mysql/ubuntu2.err: Permission denied
+/usr/bin/mysqld_safe: 1: eval: cannot create /var/lib/mysql/ubuntu2.err: Permission denied
+touch: 无法创建"/var/lib/mysql/ubuntu2.err": 权限不够
+chown: 无法访问"/var/lib/mysql/ubuntu2.err": 没有那个文件或目录
+chmod: 无法访问"/var/lib/mysql/ubuntu2.err": 没有那个文件或目录
+/usr/bin/mysqld_safe: 129: /usr/bin/mysqld_safe: cannot create /var/lib/mysql/ubuntu2.err: Permission denied
+ * The server quit without updating PID file (/var/lib/mysql/ubuntu2.pid).
+fuying@ubuntu2:/usr/bin$ sudo /etc/init.d/mysql start
+[sudo] password for fuying: 
+Starting MySQL
+. * The server quit without updating PID file (/var/lib/mysql/ubuntu2.pid).
+fuying@ubuntu2:/usr/bin$ ps -ef|grep mysqld
+fuying   18826  9873  0 08:58 pts/8    00:00:00 grep --color=auto mysqld
+fuying@ubuntu2:/usr/bin$ mysql
+ERROR 2002 (HY000): Can't connect to local MySQL server through socket '/var/lib/mysql/mysql.sock' (2)
+fuying@ubuntu2:/usr/bin$ mysql -uroot -p
+Enter password: 
+ERROR 2002 (HY000): Can't connect to local MySQL server through socket '/var/lib/mysql/mysql.sock' (2)
+
+
+
+
+
+fuying@ubuntu2:/opt/JAVA/MYSQL$ /usr/bin/mysql_install_db --user=root
+WARNING: Could not write to config file /usr/my.cnf: 权限不够
+
+Installing MySQL system tables.../usr/sbin/mysqld: error while loading shared libraries: libaio.so.1: cannot open shared object file: No such file or directory
+
+
+
+./usr/sbin/mysqld: error while loading shared libraries: libaio.so.1: cannot open shared object file: No such file or directory
+fuying@ubuntu2:/opt/JAVA/MYSQL$ sudo /usr/bin/mysql_install_db --user=root
+Installing MySQL system tables.../usr/sbin/mysqld: error while loading shared libraries: libaio.so.1: cannot open shared object file: No such file or directory
+
+
+
+
+
+最后，终于成功做以下步骤：
+fuying@ubuntu2:/opt/JAVA/MYSQL$ sudo /usr/bin/mysql_install_db --user=rootInstalling MySQL system tables...2016-10-19 09:06:14 0 [Warning] TIMESTAMP with implicit DEFAULT value is deprecated. Please use --explicit_defaults_for_timestamp server option (see documentation for more details).
+2016-10-19 09:06:14 0 [Note] Ignoring --secure-file-priv value as server is running with --bootstrap.
+2016-10-19 09:06:14 0 [Note] /usr/sbin/mysqld (mysqld 5.6.34) starting as process 22513 ...
+2016-10-19 09:06:14 22513 [Note] InnoDB: Using atomics to ref count buffer pool pages
+2016-10-19 09:06:14 22513 [Note] InnoDB: The InnoDB memory heap is disabled
+2016-10-19 09:06:14 22513 [Note] InnoDB: Mutexes and rw_locks use GCC atomic builtins
+2016-10-19 09:06:14 22513 [Note] InnoDB: Memory barrier is not used
+2016-10-19 09:06:14 22513 [Note] InnoDB: Compressed tables use zlib 1.2.3
+2016-10-19 09:06:14 22513 [Note] InnoDB: Using Linux native AIO
+2016-10-19 09:06:14 22513 [Note] InnoDB: Using CPU crc32 instructions
+2016-10-19 09:06:14 22513 [Note] InnoDB: Initializing buffer pool, size = 128.0M
+2016-10-19 09:06:14 22513 [Note] InnoDB: Completed initialization of buffer pool
+2016-10-19 09:06:14 22513 [Note] InnoDB: Highest supported file format is Barracuda.
+2016-10-19 09:06:14 22513 [Warning] InnoDB: Resizing redo log from 2*320 to 2*3072 pages, LSN=1595685
+2016-10-19 09:06:14 22513 [Warning] InnoDB: Starting to delete and rewrite log files.
+2016-10-19 09:06:14 22513 [Note] InnoDB: Setting log file ./ib_logfile101 size to 48 MB
+2016-10-19 09:06:15 22513 [Note] InnoDB: Setting log file ./ib_logfile1 size to 48 MB
+2016-10-19 09:06:15 22513 [Note] InnoDB: Renaming log file ./ib_logfile101 to ./ib_logfile0
+2016-10-19 09:06:15 22513 [Warning] InnoDB: New log files created, LSN=1595685
+2016-10-19 09:06:15 22513 [Note] InnoDB: 128 rollback segment(s) are active.
+2016-10-19 09:06:15 22513 [Note] InnoDB: Creating tablespace and datafile system tables.
+2016-10-19 09:06:15 22513 [Note] InnoDB: Tablespace and datafile system tables created.
+2016-10-19 09:06:15 22513 [Note] InnoDB: Waiting for purge to start
+2016-10-19 09:06:15 22513 [Note] InnoDB: 5.6.34 started; log sequence number 1595685
+ERROR: 1136  Column count doesn't match value count at row 1
+2016-10-19 09:06:15 22513 [ERROR] Aborting
+
+2016-10-19 09:06:15 22513 [Note] Binlog end
+2016-10-19 09:06:15 22513 [Note] InnoDB: FTS optimize thread exiting.
+2016-10-19 09:06:15 22513 [Note] InnoDB: Starting shutdown...
+2016-10-19 09:06:17 22513 [Note] InnoDB: Shutdown completed; log sequence number 1625695
+2016-10-19 09:06:17 22513 [Note] /usr/sbin/mysqld: Shutdown complete
+
+OK
+
+Filling help tables...2016-10-19 09:06:17 0 [Warning] TIMESTAMP with implicit DEFAULT value is deprecated. Please use --explicit_defaults_for_timestamp server option (see documentation for more details).
+2016-10-19 09:06:17 0 [Note] Ignoring --secure-file-priv value as server is running with --bootstrap.
+2016-10-19 09:06:17 0 [Note] /usr/sbin/mysqld (mysqld 5.6.34) starting as process 22543 ...
+2016-10-19 09:06:17 22543 [Note] InnoDB: Using atomics to ref count buffer pool pages
+2016-10-19 09:06:17 22543 [Note] InnoDB: The InnoDB memory heap is disabled
+2016-10-19 09:06:17 22543 [Note] InnoDB: Mutexes and rw_locks use GCC atomic builtins
+2016-10-19 09:06:17 22543 [Note] InnoDB: Memory barrier is not used
+2016-10-19 09:06:17 22543 [Note] InnoDB: Compressed tables use zlib 1.2.3
+2016-10-19 09:06:17 22543 [Note] InnoDB: Using Linux native AIO
+2016-10-19 09:06:17 22543 [Note] InnoDB: Using CPU crc32 instructions
+2016-10-19 09:06:17 22543 [Note] InnoDB: Initializing buffer pool, size = 128.0M
+2016-10-19 09:06:17 22543 [Note] InnoDB: Completed initialization of buffer pool
+2016-10-19 09:06:17 22543 [Note] InnoDB: Highest supported file format is Barracuda.
+2016-10-19 09:06:17 22543 [Note] InnoDB: 128 rollback segment(s) are active.
+2016-10-19 09:06:17 22543 [Note] InnoDB: Waiting for purge to start
+2016-10-19 09:06:17 22543 [Note] InnoDB: 5.6.34 started; log sequence number 1625695
+2016-10-19 09:06:17 22543 [Note] Binlog end
+2016-10-19 09:06:17 22543 [Note] InnoDB: FTS optimize thread exiting.
+2016-10-19 09:06:17 22543 [Note] InnoDB: Starting shutdown...
+2016-10-19 09:06:19 22543 [Note] InnoDB: Shutdown completed; log sequence number 1625705
+OK
+
+To start mysqld at boot time you have to copy
+support-files/mysql.server to the right place for your system
+
+PLEASE REMEMBER TO SET A PASSWORD FOR THE MySQL root USER !
+To do so, start the server, then issue the following commands:
+
+  /usr/bin/mysqladmin -u root password 'new-password'
+  /usr/bin/mysqladmin -u root -h ubuntu2 password 'new-password'
+
+Alternatively you can run:
 
   /usr/bin/mysql_secure_installation
 
-which will also give you the option of removing the test database.
-This is strongly recommended for production servers.
-
-See the manual for more instructions.
-
-Please report any problems at http://bugs.mysql.com/
-
-The latest information about MySQL is available on the web at
-
-  http://www.mysql.com
-
-Support MySQL by buying support/licenses at http://shop.mysql.com
-
-New default config file was created as /usr/my.cnf and
-will be used by default by the server when you start it.
-You may edit this file to change server settings
-
-
-
+which will also give you the option of removing the test
+databases and anonymous user created by default.  This is
+strongly recommended for production servers.
 
 See the manual for more instructions.
 
@@ -177,21 +279,6 @@ but was used in bootstrap (unless you used --defaults-file)
 and when you later start the server.
 The new default config file was created as /usr/my-new.cnf,
 please compare it with your file and take the changes you need.
-
-fuying@ubuntu2:/usr$ sudo /usr/bin/mysqld_safe &
-[1] 20580
-fuying@ubuntu2:/usr$ 161019 11:32:38 mysqld_safe Logging to '/var/lib/mysql/ubuntu2.err'.
-161019 11:32:39 mysqld_safe Starting mysqld daemon with databases from /var/lib/mysql
-
-fuying@ubuntu2:/usr$ 
-fuying@ubuntu2:/usr$ 
-fuying@ubuntu2:/usr$ 
-fuying@ubuntu2:/usr$ ps -ef|grep mysql
-root     20580 15570  0 11:32 pts/0    00:00:00 sudo /usr/bin/mysqld_safe
-root     20581 20580  0 11:32 pts/0    00:00:00 /bin/sh /usr/bin/mysqld_safe
-mysql    20657 20581  0 11:32 pts/0    00:00:00 /usr/sbin/mysqld --basedir=/usr --datadir=/var/lib/mysql --plugin-dir=/usr/lib64/mysql/plugin --user=mysql --log-error=/var/lib/mysql/ubuntu2.err --pid-file=/var/lib/mysql/ubuntu2.pid
-fuying   20756 15570  0 11:33 pts/0    00:00:00 grep --color=auto mysql
-
 
 
 
