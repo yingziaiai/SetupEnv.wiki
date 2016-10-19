@@ -153,4 +153,47 @@ You may edit this file to change server settings
 
 
 
+See the manual for more instructions.
+
+You can start the MySQL daemon with:
+
+  cd /usr ; /usr/bin/mysqld_safe &
+
+You can test the MySQL daemon with mysql-test-run.pl
+
+  cd mysql-test ; perl mysql-test-run.pl
+
+Please report any problems at http://bugs.mysql.com/
+
+The latest information about MySQL is available on the web at
+
+  http://www.mysql.com
+
+Support MySQL by buying support/licenses at http://shop.mysql.com
+
+WARNING: Found existing config file /usr/my.cnf on the system.
+Because this file might be in use, it was not replaced,
+but was used in bootstrap (unless you used --defaults-file)
+and when you later start the server.
+The new default config file was created as /usr/my-new.cnf,
+please compare it with your file and take the changes you need.
+
+fuying@ubuntu2:/usr$ sudo /usr/bin/mysqld_safe &
+[1] 20580
+fuying@ubuntu2:/usr$ 161019 11:32:38 mysqld_safe Logging to '/var/lib/mysql/ubuntu2.err'.
+161019 11:32:39 mysqld_safe Starting mysqld daemon with databases from /var/lib/mysql
+
+fuying@ubuntu2:/usr$ 
+fuying@ubuntu2:/usr$ 
+fuying@ubuntu2:/usr$ 
+fuying@ubuntu2:/usr$ ps -ef|grep mysql
+root     20580 15570  0 11:32 pts/0    00:00:00 sudo /usr/bin/mysqld_safe
+root     20581 20580  0 11:32 pts/0    00:00:00 /bin/sh /usr/bin/mysqld_safe
+mysql    20657 20581  0 11:32 pts/0    00:00:00 /usr/sbin/mysqld --basedir=/usr --datadir=/var/lib/mysql --plugin-dir=/usr/lib64/mysql/plugin --user=mysql --log-error=/var/lib/mysql/ubuntu2.err --pid-file=/var/lib/mysql/ubuntu2.pid
+fuying   20756 15570  0 11:33 pts/0    00:00:00 grep --color=auto mysql
+
+
+
+
+
 
