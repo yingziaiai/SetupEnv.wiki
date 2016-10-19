@@ -1,6 +1,7 @@
 最后按如下成功：
 http://liyonghui160com.iteye.com/blog/2175936
 http://blog.csdn.net/cougar0709/article/details/6362894
+http://blog.csdn.net/u010257584/article/details/51320542
 
 
 mysql版本基本有三种类型：deb, tar.gz. rpm
@@ -439,7 +440,6 @@ http://www.mysql.com
 Support MySQL by buying support/licenses at http://shop.mysql.com
 
 WARNING: Found existing config file /usr/my.cnf on the system. Because this file might be in use, it was not replaced, but was used in bootstrap (unless you used --defaults-file) and when you later start the server. The new default config file was created as /usr/my-new.cnf, please compare it with your file and take the changes you need.
-
 
 
 
