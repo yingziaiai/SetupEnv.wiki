@@ -1,3 +1,8 @@
+hive学习资源:
+
+https://cwiki.apache.org/confluence/display/Hive/LanguageManual+DDL#LanguageManualDDL-Create/Drop/TruncateTable
+
+
 场景：
 1. 创建数据库在指定位置 locate
 2. create table student;
@@ -159,3 +164,9 @@ Caused by: java.io.EOFException: Can not read response from server. Expected to 
 MapReduce Jobs Launched: 
 Stage-Stage-1: Map: 1   Cumulative CPU: 2.3 sec   HDFS Read: 252 HDFS Write: 111 SUCCESS
 Total MapReduce CPU Time Spent: 2 seconds 300 msec
+
+
+最终发现当把mysql配为开机启动后就不报错误了；
+
+
+
