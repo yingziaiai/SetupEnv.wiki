@@ -26,6 +26,13 @@ http://rogerdudler.github.io/git-guide/index.zh.html
 
 http://blog.csdn.net/zhang_red/article/details/25111809
 
+图文添加ssh-key:
+http://www.cnblogs.com/yourihua/archive/2012/07/07/2580147.html
+
+思维导图概括：
+http://www.cnblogs.com/jackge/archive/2013/08/17/3264801.html
+
+
 
 https://github.com/yingziaiai/handbook/blob/master/other/Git%E5%B8%B8%E7%94%A8%E5%91%BD%E4%BB%A4%E6%B8%85%E5%8D%95.md#Git%E6%8E%A8%E5%90%913%E4%B8%AA%E5%BA%93
 
@@ -33,4 +40,3 @@ http://mp.weixin.qq.com/s?__biz=MzA4NTQwNDcyMA==&mid=2650662303&idx=1&sn=3df7cba
 
 据说要配置ssh，不过真心不知道配这个作用，也不想配，因为分布式下配置免密钥登录时用了这个的，会不会搞的混乱或覆盖，所以不敢冒然去配置，于是试着直接在shell端使用：
 git clone https://github.com/apache/hadoop.git /home/username/gitProjects/
-
