@@ -32,3 +32,36 @@ ctrl+f  向下移动一屏；
 
 Ubuntu 更改文件夹权限及chmod详细用法 
 http://blog.chinaunix.net/uid-21880738-id-1813031.html
+
+
+
+ubuntu常用在工作中各类型命令：
+1.文件
+2.文件夹
+3.网络
+4.进程
+5.查找安装包信息
+http://www.linuxidc.com/Linux/2015-03/115605.htm
+Linux系统入门学习：如何在Ubuntu上检查一个软件包是否安装
+
+5.1 要检查特定的包，比如firefox是否安装了，使用这个命令：
+
+dpkg -s firefox
+
+dpkg-query -l firefox
+
+要列出你系统中安装的所有包，输入下面的命令：
+
+dpkg --get-selections
+
+上面的输出可能会非常长，这依赖于你的系统已安装的包。
+
+你同样可以通过grep来过滤割到更精确的包。比如，我想要使用dpkg命令查看系统中安装的gcc包：
+
+dpkg --get-selections | grep gcc
+
+此外，你可以使用“-L”参数来找出包中文件的位置。
+
+dpkg -L gcc-4.8
+
+但这个命令有一个问题就是，如果安装文件很大，但这个命令输出前面的页数就看不到了。
