@@ -34,6 +34,7 @@ Ubuntu 更改文件夹权限及chmod详细用法
 http://blog.chinaunix.net/uid-21880738-id-1813031.html
 
 
+http://www.educity.cn/linux/660186.html
 
 ubuntu常用在工作中各类型命令：
 1.文件
@@ -42,6 +43,9 @@ ubuntu常用在工作中各类型命令：
 4.进程
 5.查找安装包信息
 http://www.linuxidc.com/Linux/2015-03/115605.htm
+ ubuntu下如何查看软件安装目录以及安装版本
+http://blog.csdn.net/micheal_j/article/details/7386623
+
 Linux系统入门学习：如何在Ubuntu上检查一个软件包是否安装
 
 5.1 要检查特定的包，比如firefox是否安装了，使用这个命令：
@@ -65,3 +69,48 @@ dpkg --get-selections | grep gcc
 dpkg -L gcc-4.8
 
 但这个命令有一个问题就是，如果安装文件很大，但这个命令输出前面的页数就看不到了。
+
+
+
+查看Ubuntu应用端口开放状态
+netstat -ap
+ 
+查看8080端口，则可以结合grep命令：
+ 
+netstat -ap | grep 8080
+ 
+如查看8888端口，则在终端中输入：
+ 
+lsof -i:8888
+
+
+可以使用ps命令。它能显示当前运行中进程的相关信息，包括进程的PID
+
+ps -ef|gep mysql
+
+http://blog.csdn.net/cnmilan/article/details/34104713
+
+
+
+ubuntu设置开机启动方法：
+
+法一：
+http://www.jb51.net/article/74124.htm
+
+1、、软件环境：
+Ubuntu 14.04.1 LTS (GNU/Linux 3.13.0-32-generic x86_64)
+MySQL 5.6.27 x64
+2、方法一
+最简单的方法是执行命令：
+复制代码 代码如下:
+
+# update-rc.d mysql defaults
+ Adding system startup for /etc/init.d/mysql ...
+   /etc/rc0.d/K20mysql -> ../init.d/mysql
+   /etc/rc1.d/K20mysql -> ../init.d/mysql
+   /etc/rc6.d/K20mysql -> ../init.d/mysql
+   /etc/rc2.d/S20mysql -> ../init.d/mysql
+   /etc/rc3.d/S20mysql -> ../init.d/mysql
+   /etc/rc4.d/S20mysql -> ../init.d/mysql
+   /etc/rc5.d/S20mysql -> ../init.d/mysql
+注意：移除MySQL的开机服务可执行命令update-rc.d mysql remove
