@@ -48,4 +48,52 @@ http://www.tuicool.com/articles/jM7Nn2/
 
 http://www.cnblogs.com/niocai/archive/2011/11/04/2236458.html
 
+http://blog.csdn.net/u011007180/article/details/52589391
+
+hadoop 源码编译 导入eclipse
+http://lbxhappy.iteye.com/blog/1853729
+
+http://www.tuicool.com/articles/eEFriq
+
 mvn package -DskipTests -Pdist,native
+mvn eclipse:eclipse -DskipTests
+
+接下来，开始源代码之旅：
+http://www.codesky.net/article/201208/171180.html
+
+Intellij IDEA 调试Hadoop 源码
+http://blog.csdn.net/besley/article/details/18358095
+
+如何高效的阅读hadoop源代码？
+http://dongxicheng.org/mapreduce-nextgen/how-to-read-hadoop-code-effectively/
+
+http://f.dataguru.cn/thread-138535-1-1.html
+
+hadoop源代码组织结构与阅读技巧
+
+http://www.cnblogs.com/archimedes/p/study-hadoop-sourcecode.html
+
+Hadoop阅读笔记（五）——重返Hadoop目录结构
+
+http://www.cnblogs.com/bigdataZJ/p/hadoopreading5.html
+
+http://book.51cto.com/art/201312/422113.htm
+
+远程调试hadoop
+https://www.iteblog.com/archives/897
+
+　tool：提供一些命令行工具，如DistCp，archive
+　　mapreduce： Hadoop的Map/Reduce实现
+　　filecache： 提供HDFS文件的本地缓存，用于加快Map/Reduce的数据访问速度
+　　fs： 文件系统的抽象，可以理解为支持多种文件系统实现的统一文件访问接口
+　　hdfs： HDFS，Hadoop的分布式文件系统实现
+　　ipc： 一个简单的IPC的实现，依赖于io提供的编解码功能
+　　io： 表示层。将各种数据编码/解码，方便于在网络上传输
+　　net： 封装部分网络功能，如DNS，socket
+　　security： 用户和用户组信息
+　　conf： 系统的配置参数
+　　metrics： 系统统计数据的收集，属于网管范畴
+　　util： 工具类
+　　record： 根据DDL（数据描述语言）自动生成他们的编解码函数，目前可以提供C++和Java
+　　http： 基于Jetty的HTTP Servlet，用户通过浏览器可以观察文件系统的一些状态信息和日志
+　　log： 提供HTTP访问日志的HTTP Servlet
