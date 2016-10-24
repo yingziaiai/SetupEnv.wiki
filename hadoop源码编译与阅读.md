@@ -22,3 +22,30 @@ http://www.tuicool.com/articles/2MV7za
 http://www.bkjia.com/Linuxjc/960203.html
 
 https://www.iteblog.com/archives/897
+
+
+源码编译：
+下载hadoop源码；
+由于之前已经设置好JAVA_HOME, MAVEN_HOME,
+然后安装protoc:(http://www.cnblogs.com/hzhida/archive/2012/08/06/2624998.html)
+~/.bashrc:
+
+不过安装过程中出现依赖错误：
+checking how to run the C++ preprocessor... /lib/cpp
+configure: error: C++ preprocessor "/lib/cpp" fails sanity check
+See `config.log' for more details.
+
+#sudo apt-get install build-essential
+ ./configure --prefix=/home/work /protobuf/  
+
+    make && make install
+
+    编译成功后将export PATH= /home/work /protobuf/bin:$PATH加入到环境变量中
+
+    最后输入  protoc --version命令，如显示libprotoc 2.5.0则安装成功
+
+http://www.tuicool.com/articles/jM7Nn2/
+
+http://www.cnblogs.com/niocai/archive/2011/11/04/2236458.html
+
+mvn package -DskipTests -Pdist,native
