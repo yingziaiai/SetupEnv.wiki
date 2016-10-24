@@ -114,3 +114,8 @@ MySQL 5.6.27 x64
    /etc/rc4.d/S20mysql -> ../init.d/mysql
    /etc/rc5.d/S20mysql -> ../init.d/mysql
 注意：移除MySQL的开机服务可执行命令update-rc.d mysql remove
+
+
+当时有一个需求是安装hbase时需要将2.5.2相关的hadoop替换掉原包中2.2.0版本的，于是想要查看包下所有hadoop*的包：
+ls -al |grep had*
+cp had* path
