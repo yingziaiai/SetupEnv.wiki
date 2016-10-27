@@ -1,0 +1,28 @@
+http://www.readern.com/sublime-text-latex-chinese-under-mac.html
+http://blog.csdn.net/songrotek/article/details/46457571
+整体是参照上两文，稍有整合，安装的是MacTex Basic版本：
+
+遇到的问题：
+当安装完测试时，发现command+B显示no build system的错误，选择 Tools-> Build System -> latex
+
+对于中文问题的解决，按第二个文章解决：
+
+点击Browse Package，然后
+
+打开编辑~/Library/Application\ Support/Sublime\ Text/Packages/Users/LaTeX.sublime-settings，将其中”builder”条目改为： 
+“builder”: “simple” 
+接着打开编辑~/Library/Application\ Support/Sublime\ Text/Packages/LaTeXTools/builders/simpleBuilder.py 
+找到其中大概第41行 
+pdflatex = [“pdflatex”, “-interaction=nonstopmode”, “-synctex=1″] 
+修改为 
+pdflatex = [“xelatex”, “-interaction=nonstopmode”, “-synctex=1″] 
+保存后关闭，重新编译一下，中文正常啦！
+
+在线版本：
+http://bbs.pinggu.org/thread-3310412-1-1.html
+LaTeX可以进行线上编纂，好处是能够随时自动保存工作进度和数据，而且可以多人合作编写文档。
+
+常用的LaTex online compiler基本就是sharelatex.com和writelatex.com这两个，需要注册，基本账户免费。
+
+使用案例：
+http://cv.qiaobutang.com/tpl/?keyword=java+%E5%BC%80%E5%8F%91&order=relevance
