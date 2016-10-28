@@ -15,4 +15,11 @@ Caused by: org.apache.hadoop.ipc.RemoteException(java.io.IOException): File /hom
 
 这个问题是由于datanode没有启动导致的，至于datanode为什么没有启动起来，去看另一篇博文：那些年踩过的Hadoop坑（http://blog.csdn.net/sunnyyoona/article/details/51659080）
 
-3. 外部表，内部表，分区表使用场景与注意细节：
+3. fuying@ubuntu2:/opt/BIGDATA/hadoop-2.5.0-cdh5.3.6$ sudo service mysql start
+Starting MySQL
+.... * The server quit without updating PID file (/var/lib/mysql/ubuntu2.pid).
+
+
+4. 外部表，内部表，分区表使用场景与注意细节：
+http://blog.chinaunix.net/uid-77311-id-4586440.html
+
