@@ -23,3 +23,6 @@ Starting MySQL
 4. 外部表，内部表，分区表使用场景与注意细节：
 http://blog.chinaunix.net/uid-77311-id-4586440.html
 
+
+http://blog.csdn.net/jiedushi/article/details/6778521
+
