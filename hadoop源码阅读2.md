@@ -63,3 +63,7 @@ YARN采用了新的软件设计思想，包括对象服务化、事件驱动的�
 在MRAppMaster中，它只负责管理一个作业，包括该作业的资源申请、作业运行过程监控和作业容错等。MRAppMaster使用服务模型和事件驱动的异步编程模型对JobInProgress和TaskInProgress进行了重写（分别对应JobImpl和TaskImpl），并让Map Task和Reduce Task（Map Task和Reduce Task重用了MRv1中的代码）直接通过RPC将信息汇报给MRAppMaster。此外，为了能够运行于YARN之上，MRAppMaster还要与ResourceManager和NodeManager两个新的服务通信（用到两个新的RPC协议），以申请资源和启动任务，这些都使得MRAppMaster完全不同于JobTracker。
 在接下来几篇文章中，我将重点剖析MRAppMaster的内部实现原理。
 
+
+源码测试实例：
+http://www.cnblogs.com/shishanyuan/p/4172806.html
+http://www.cnblogs.com/shishanyuan/p/4177908.html
