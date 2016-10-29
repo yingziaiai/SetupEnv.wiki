@@ -67,3 +67,26 @@ YARN采用了新的软件设计思想，包括对象服务化、事件驱动的�
 源码测试实例：
 http://www.cnblogs.com/shishanyuan/p/4172806.html
 http://www.cnblogs.com/shishanyuan/p/4177908.html
+
+yarn API实例：
+hadoop Yarn 编程API
+
+http://www.cnblogs.com/i80386/p/3641093.html
+
+Hadoop MapReduce JAVA API
+
+http://jenmhdn.iteye.com/blog/1668380
+
+ hadoop MapReduce实例解析
+
+http://www.codesky.net/article/201208/171338.html
+
+http://blog.csdn.net/zhangzhaokun/article/details/5597433
+
+http://blog.csdn.net/xuqianghit/article/details/6580253
+
+http://blog.csdn.net/jjp837661103/article/details/41543055
+
+
+Mongodb Mapreduce 初窥
+http://www.cnblogs.com/daizhj/archive/2010/06/10/1755761.html
