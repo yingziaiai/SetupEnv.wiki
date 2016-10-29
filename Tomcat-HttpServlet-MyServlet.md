@@ -50,6 +50,23 @@ http://adam6948.iteye.com/blog/1491454
 可以断定是这样的结构： Servlet接口（init(), service()）--GenericServlet类－－HttpServlet
 当tomcat解析并启动web容器时初始化了许多自定义的Servlet,如ActionServlet,MyServlet等，当请求来时，web容器又负责解析与找到对应的Servlet去处理请求，这时HttpServlet servlet= new MyServlet(); servlet.service();--所以就只需求继承HttpServlet以及重写其doGet(),doPost();--------所以余下的就是验证tomcat启动收到http请求时是如何调用service的，是不是一个HttpServlet servlet= new MyServlet(); servlet.service();
 
+
+http://blog.csdn.net/u013063153/article/details/48156983
+http://hi.csdn.net/attachment/201001/29/469264_1264752624Bj4d.jpg
+
+form表单 servlet tomcat原理
+http://www.cnblogs.com/newsouls/p/3770662.html
+
+http://www.cnblogs.com/RascallySnake/archive/2010/07/27/1786160.html
+
+
+postman 分析http
+http://www.tuicool.com/articles/byAnm2u
+
+http://jingyan.baidu.com/article/c843ea0bafbd0777931e4ad2.html
+
+http://blog.sina.com.cn/s/blog_0ee72b370101brol.html
+
 一个简单的jsp+servlet实例，实现简单的登录
 
 http://blog.sina.com.cn/s/blog_5c5bc9070100z7wb.html
