@@ -26,3 +26,11 @@ LaTeX可以进行线上编纂，好处是能够随时自动保存工作进度和
 
 使用案例：
 http://cv.qiaobutang.com/tpl/?keyword=java+%E5%BC%80%E5%8F%91&order=relevance
+
+http://savagegarden.iteye.com/blog/2072685
+
+https://github.com/matrix-lisp/moderncv
+
+http://www.latexstudio.net/archives/3611
+
+http://www.cnblogs.com/aoaoblogs/archive/2013/01/24/2874595.html
