@@ -34,3 +34,14 @@ https://github.com/matrix-lisp/moderncv
 http://www.latexstudio.net/archives/3611
 
 http://www.cnblogs.com/aoaoblogs/archive/2013/01/24/2874595.html
+
+
+
+
+4. 在线创建 CV 
+http://pdfcv.com/
+http://www.cvtemplate.co.uk/
+
+
+5. CV 注意事项：
+http://www.cvtemplate.co.uk/writeacv.aspx
