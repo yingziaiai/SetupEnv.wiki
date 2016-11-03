@@ -45,3 +45,21 @@ http://www.cvtemplate.co.uk/
 
 5. CV 注意事项：
 http://www.cvtemplate.co.uk/writeacv.aspx
+
+
+插入图片位置
+
+\begin{picture}(1,1)
+\put(-105,-15){\includegraphics[width=1.00in,height=1.00in]{1.jpg}}
+\end{picture} 
+
+图文并排
+
+\begin{minipage}[b]{.25\linewidth}
+\begin{flushright}
+somecontent
+\end{flushright}
+\end{minipage}
+\begin{minipage}[b]{.25\linewidth}
+\includegraphics[height=6\baselineskip]{1}
+\end{minipage}
