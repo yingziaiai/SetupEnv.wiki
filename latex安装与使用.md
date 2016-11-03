@@ -63,3 +63,22 @@ somecontent
 \begin{minipage}[b]{.25\linewidth}
 \includegraphics[height=6\baselineskip]{1}
 \end{minipage}
+
+
+
+
+\begin{minipage}[b]{.5\linewidth}
+\begin{flushleft}
+\LARGE \textbf{大数据开发工程师} \\
+\normalsize hadoop, hive, hbase \\
+test \\
+\end{flushleft}
+\end{minipage}
+\begin{minipage}[b]{0.32\linewidth}
+\begin{flushright}
+contents
+\end{flushright}
+\end{minipage}
+\begin{minipage}[b]{1.5\linewidth}
+\includegraphics[height=6\baselineskip]{1}
+\end{minipage}
