@@ -3,6 +3,12 @@ https://cwiki.apache.org/confluence/display/Hive/Home#Home-UserDocumentation
 
 http://blog.csdn.net/lifuxiangcaohui/article/details/40588929
 
+http://www.tuicool.com/articles/YZR77v
+
+http://blog.csdn.net/scgaliguodong123_/article/details/46993005
+
+http://blog.sina.com.cn/s/blog_4d90777d01000asm.html
+
 
 
 
@@ -80,7 +86,6 @@ hive的严格模式(strict mode)---hive-site.xml-hive.mapred.mode
 在strict mode下的操作：
 
 explain： 解析出参数，然后加载到mapreduce模板；
-
 
 
 
