@@ -1,6 +1,8 @@
 https://cwiki.apache.org/confluence/display/Hive/GettingStarted
 https://cwiki.apache.org/confluence/display/Hive/Home#Home-UserDocumentation
 
+http://blog.csdn.net/lifuxiangcaohui/article/details/40588929
+
 
 
 
