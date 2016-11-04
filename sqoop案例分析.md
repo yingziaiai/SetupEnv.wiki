@@ -1,3 +1,7 @@
+sqoop概述架构
+sqoop的整体架构
+http://www.jianshu.com/p/dd723351b39e
+
 fuying@ubuntu2:/opt/BIGDATA/sqoop-1.4.5-cdh5.3.6$ bin/sqoop import --connect jdbc:mysql://ubuntu2:3306/test --username root --password woshiwo --table my_user
 Warning: /opt/BIGDATA/sqoop-1.4.5-cdh5.3.6/bin/../../hbase does not exist! HBase imports will fail.
 Please set $HBASE_HOME to the root of your HBase installation.
