@@ -2,6 +2,8 @@ https://cwiki.apache.org/confluence/display/Hive/GettingStarted
 https://cwiki.apache.org/confluence/display/Hive/Home#Home-UserDocumentation
 
 
+
+
 1.hive安装好后在hive-site.xml中配置元数据存储地方为mysql数据库；
 然后在使用过程中，分如下几个类别：
 1、常见命令行，如quit, exit, set等等：
@@ -12,6 +14,7 @@ https://cwiki.apache.org/confluence/display/Hive/FileFormats
 https://cwiki.apache.org/confluence/display/Hive/LanguageManual+Types
 
 然后接下来就是具体操作了：分为DDL, DML
+http://blog.csdn.net/young2simple/article/details/49721899
 DDL:定义语言
 Hive中的数据库本质上仅仅是HDFS的一个目录，数据库中的表将会以这个数据库目录子目录的形式存储
 其中又分为如下几大类的ＤＤＬ：(create/drop/alter/truncate/show/describe)，
