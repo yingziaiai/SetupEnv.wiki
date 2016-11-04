@@ -1,3 +1,7 @@
+https://cwiki.apache.org/confluence/display/Hive/GettingStarted
+https://cwiki.apache.org/confluence/display/Hive/Home#Home-UserDocumentation
+
+
 1.hive安装好后在hive-site.xml中配置元数据存储地方为mysql数据库；
 然后在使用过程中，分如下几个类别：
 1、常见命令行，如quit, exit, set等等：
