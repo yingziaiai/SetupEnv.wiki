@@ -35,6 +35,21 @@ hive中几种排序：order by(对多个reduce时不起作用) ,sort by，distri
 distinct与group by
 
 单个reduce时，sort by与order by一样
+http://www.tuicool.com/articles/vEVZRz2
+
+http://blog.sina.com.cn/s/blog_6676d74d0102vm2c.html
+
+http://blog.csdn.net/szstephenzhou/article/details/8446481
+
+http://www.cnblogs.com/CareySon/p/DifferenceBetweenCountStarAndCount1.html
+
+collection items terminated by
+
+http://www.cnblogs.com/justff/p/3453678.html
+
+join:
+
+http://blog.csdn.net/shadowyelling/article/details/7684714
 
 然后就是自定义UDF
 
