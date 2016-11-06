@@ -119,3 +119,8 @@ MySQL 5.6.27 x64
 当时有一个需求是安装hbase时需要将2.5.2相关的hadoop替换掉原包中2.2.0版本的，于是想要查看包下所有hadoop*的包：
 ls -al |grep had*
 cp had* path
+
+
+Ubuntu(Linux) 下 unzip 命令使用详解
+
+http://www.cnblogs.com/daizhuacai/archive/2013/07/06/3174885.html
