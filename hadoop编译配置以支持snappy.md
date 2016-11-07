@@ -20,6 +20,12 @@ CDH版本的hadoop与Apache版本的hadoop编译法不一样：
 对于Apache的hadoop版本，只需要按默认方式安装好snappy, 并将编译好的native包copy到已安装的hadoop native下即可；
 但对于CDH的，http://www.cnblogs.com/ivanny/p/cdh_hadoop_with_snappy.html
 
+当然按这个编译也出现了一个小问题：
+ERROR] Failed to execute goal org.apache.maven.plugins:maven-antrun-plugin:1.7:run (dist) on project hadoop-hdfs-httpfs: An Ant BuildException has occured: exec returned: 2
+[ERROR] around Ant part ...<exec dir="/home/pory/workplace/hadoop-2.4.1-src/hadoop-hdfs-project/hadoop-hdfs-httpfs/target" executable="sh" failonerror="true">... @ 10:134 in /home/pory/workplace/hadoop-2.4.1-src/hadoop-hdfs-project/hadoop-hdfs-httpfs/target/antrun/build-main.xml
+
+然后到对应的download里删除下载的只有5M的apache-tomcat即可，而不是https://my.oschina.net/laigous/blog/356552这里描述的解决方案。
+
 mvn package -Pdist,native -DskipTests -Dtar  -Drequire.snappy
 会出现错误：http://blog.csdn.net/feng27156/article/details/40150667
 [ERROR] Exit code: 137 - /usr/hadoop/workspace/hadoop-2.4.1-src/hadoop-hdfs-project/hadoop-hdfs/src/main/Java/org/apache/hadoop/hdfs/tools/offlineEditsViewer/XmlEditsVisitor.java:32: 警告: OutputFormat是内部专用 API, 可能会在未来发行版中删除
