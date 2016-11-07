@@ -20,7 +20,7 @@ CDH版本的hadoop与Apache版本的hadoop编译法不一样：
 对于Apache的hadoop版本，只需要按默认方式安装好snappy, 并将编译好的native包copy到已安装的hadoop native下即可；
 但对于CDH的，http://www.cnblogs.com/ivanny/p/cdh_hadoop_with_snappy.html
 
-当然按这个编译也出现了一个小问题：
+当然按这个编译也出现了一个小问题：http://bbs.csdn.net/topics/390856968
 ERROR] Failed to execute goal org.apache.maven.plugins:maven-antrun-plugin:1.7:run (dist) on project hadoop-hdfs-httpfs: An Ant BuildException has occured: exec returned: 2
 [ERROR] around Ant part ...<exec dir="/home/pory/workplace/hadoop-2.4.1-src/hadoop-hdfs-project/hadoop-hdfs-httpfs/target" executable="sh" failonerror="true">... @ 10:134 in /home/pory/workplace/hadoop-2.4.1-src/hadoop-hdfs-project/hadoop-hdfs-httpfs/target/antrun/build-main.xml
 
@@ -50,4 +50,3 @@ mvn clean package -DskipTests -Pdist,native -Dtar -Dsnappy.lib=(hadoop-snappy里
 http://www.lxway.com/500989092.htm
 之前还犯过的错误是把apache hadoop编译的native 换到了cdh下，虽然checknative成功的，但是在hive下使用时：
 Exceptionin thread "main" java.lang.UnsatisfiedLinkError:org.apache.hadoop.util.NativeCrc32.nativeComputeChunkedSumsByteArray(IIBIBIILjav
-
