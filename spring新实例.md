@@ -44,3 +44,10 @@ https://spring.io/guides/gs/authenticating-ldap/
 
 file upload
 https://spring.io/guides/gs/uploading-files/
+
+
+以下是spring+yarn+mapreduce:
+https://spring.io/guides/gs/yarn-basic/
+
+跨域提交：
+https://spring.io/guides/gs/rest-service-cors/
