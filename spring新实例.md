@@ -36,3 +36,9 @@ http://www.2cto.com/kf/201401/275827.html
 http://www.cnblogs.com/xinzhao/p/5551828.html
 
 
+还有一个spring LDAP:
+LDAP用户验证(Spring-LDAP)
+http://blog.csdn.net/whuqin/article/details/7448136
+
+https://spring.io/guides/gs/authenticating-ldap/
+
