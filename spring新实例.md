@@ -4,3 +4,15 @@ Spring Boot 集成MyBatis
 基于SpringBoot + Mybatis实现SpringMVC Web项目【原创】
 http://7player.cn/2015/08/30/%E3%80%90%E5%8E%9F%E5%88%9B%E3%80%91%E5%9F%BA%E4%BA%8Espringboot-mybatis%E5%AE%9E%E7%8E%B0springmvc-web%E9%A1%B9%E7%9B%AE/
 
+
+看官网上挺多实例的，而且发现官网的例子更加清晰与符合文章意欲描述的特性，这样去编译查看其实例可以更深入准确的把握含义。
+于是下载了打算编译，结果发现要求是JDK版本要是1.8以上，
+不然报错：
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.1:compile (default-compile) on project gs-rest-service: Fatal error compiling: 无效的目标发行版: 1.8 -> [Help 1]
+[ERROR] 
+
+http://www.tuicool.com/articles/uUJjEb
+
+http://blog.csdn.net/tianxiawuzhei/article/details/48263789
+
+
