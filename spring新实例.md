@@ -56,3 +56,7 @@ https://spring.io/guides/gs/rest-service-cors/
 
 Consuming a RESTful Web Service with jQuery
 https://spring.io/guides/gs/consuming-rest-jquery/
+
+
+ＪＰＡ：
+https://spring.io/guides/gs/accessing-data-jpa/
