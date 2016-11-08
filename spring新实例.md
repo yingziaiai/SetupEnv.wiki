@@ -42,3 +42,5 @@ http://blog.csdn.net/whuqin/article/details/7448136
 
 https://spring.io/guides/gs/authenticating-ldap/
 
+file upload
+https://spring.io/guides/gs/uploading-files/
