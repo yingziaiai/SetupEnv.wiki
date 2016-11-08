@@ -66,3 +66,12 @@ https://spring.io/guides/gs/accessing-data-mongodb/
 batch job
 
 https://spring.io/guides/gs/batch-processing/
+
+Validating Form Input
+
+https://spring.io/guides/gs/validating-form-input/
+
+
+https://spring.io/guides/gs/messaging-redis/
+
+https://spring.io/guides/gs/messaging-rabbitmq/
