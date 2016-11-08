@@ -62,3 +62,7 @@ https://spring.io/guides/gs/consuming-rest-jquery/
 https://spring.io/guides/gs/accessing-data-jpa/
 
 https://spring.io/guides/gs/accessing-data-mongodb/
+
+batch job
+
+https://spring.io/guides/gs/batch-processing/
