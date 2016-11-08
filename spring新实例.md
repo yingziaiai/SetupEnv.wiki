@@ -60,3 +60,5 @@ https://spring.io/guides/gs/consuming-rest-jquery/
 
 ＪＰＡ：
 https://spring.io/guides/gs/accessing-data-jpa/
+
+https://spring.io/guides/gs/accessing-data-mongodb/
