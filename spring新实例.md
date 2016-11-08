@@ -27,4 +27,8 @@ http://www.cnblogs.com/midnight-coder/p/5561665.html
  
 then see the result with 'localhost:8080/greeting?name=xingxing'
 
+http://blog.csdn.net/chenloveit/article/details/38779149
+
+http://www.2cto.com/kf/201401/275827.html
+
 
