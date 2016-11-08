@@ -51,3 +51,6 @@ https://spring.io/guides/gs/yarn-basic/
 
 跨域提交：
 https://spring.io/guides/gs/rest-service-cors/
+
+Consuming a RESTful Web Service with jQuery
+https://spring.io/guides/gs/consuming-rest-jquery/
