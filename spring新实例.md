@@ -32,3 +32,7 @@ http://blog.csdn.net/chenloveit/article/details/38779149
 http://www.2cto.com/kf/201401/275827.html
 
 
+以上全是使用了spring boot;
+http://www.cnblogs.com/xinzhao/p/5551828.html
+
+
