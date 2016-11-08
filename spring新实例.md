@@ -23,4 +23,8 @@ http://blog.csdn.net/tianxiawuzhei/article/details/48263789
 
 http://www.cnblogs.com/midnight-coder/p/5561665.html
 
+真的要多看官网的描述思想，这样才能跟着完成任务，不然想太多，比如这里跟着git下来后，我就开始自己编译想导入eclipse,结果人家就是一开始通过不了，整个项目多又杂的，后来自己eclipse->create maven project->quickstart->update the pom.xml->edit the source code , and run the main java with JAVA Application, then it passed
+ 
+then see the result with 'localhost:8080/greeting?name=xingxing'
+
 
