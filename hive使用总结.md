@@ -88,4 +88,16 @@ hive的严格模式(strict mode)---hive-site.xml-hive.mapred.mode
 explain： 解析出参数，然后加载到mapreduce模板；
 
 
+  Sequence Files 
+https://my.oschina.net/xiangtao/blog/406553?p={{totalPage}}
+
+http://blog.csdn.net/lucien_zong/article/details/10569073
+
+http://itindex.net/detail/47472-%E5%AD%A6%E4%B9%A0-programing-hive
+
+hive各种文件格式与压缩方式的结合测试
+http://blog.csdn.net/chenyi8888/article/details/14281939
+
+
+
 
