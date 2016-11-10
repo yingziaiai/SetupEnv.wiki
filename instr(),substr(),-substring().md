@@ -1,5 +1,7 @@
 http://www.jb51.net/article/76471.htm
 
+http://www.cnblogs.com/gzggyy/archive/2013/06/21/3148610.html
+
 Oracle的substr函数简单用法
 substr(字符串,截取开始位置,截取长度) //返回截取的字
 substr('Hello World',0,1) //返回结果为 'H'  *从字符串第一个字符开始截取长度为1的字符串
