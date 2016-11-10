@@ -134,3 +134,8 @@ head -10 filename
 
 linux写脚本，需要ls只显示前10个文件，怎么实现？
 ls -1 | sort -u | head -10
+
+
+
+用sed截取程序日志中某个时间范围内的文本
+http://www.aikaiyuan.com/4202.html
