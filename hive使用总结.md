@@ -100,4 +100,9 @@ http://blog.csdn.net/chenyi8888/article/details/14281939
 
 
 
+UDF, UDAF:
+http://computerdragon.blog.51cto.com/6235984/1288567/
+
+
+
 
