@@ -124,3 +124,13 @@ cp had* path
 Ubuntu(Linux) 下 unzip 命令使用详解
 
 http://www.cnblogs.com/daizhuacai/archive/2013/07/06/3174885.html
+
+
+
+linux 查看文件前10条记录
+head -n 10 filename
+head -n10 filename
+head -10 filename
+
+linux写脚本，需要ls只显示前10个文件，怎么实现？
+ls -1 | sort -u | head -10
