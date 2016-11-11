@@ -40,3 +40,7 @@ http://mp.weixin.qq.com/s?__biz=MzA4NTQwNDcyMA==&mid=2650662303&idx=1&sn=3df7cba
 
 据说要配置ssh，不过真心不知道配这个作用，也不想配，因为分布式下配置免密钥登录时用了这个的，会不会搞的混乱或覆盖，所以不敢冒然去配置，于是试着直接在shell端使用：
 git clone https://github.com/apache/hadoop.git /home/username/gitProjects/
+
+
+本地创建好项目后要与git建立连接：先创建本地仓库，再在git上创建仓库，然后再创建连接去传输：
+http://blog.csdn.net/haizhu668/article/details/40584399
