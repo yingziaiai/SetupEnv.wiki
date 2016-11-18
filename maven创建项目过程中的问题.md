@@ -21,3 +21,8 @@ http://www.mamicode.com/info-detail-1099515.html
 如果还有 missing 的jar，再项目右键maven->update project，但是这次勾选 Force Update ...那一行，再OK。
 
 如果此时依然有 missing的jar，按照 buildpath 提示的 jar包missing 路径，去 maven 本地仓库中对应位置，删掉 该 jar 包的 xxx.lastUpdated 文件，之后，再重新执行 项目右键maven->update project。
+
+
+
+build path 中提示src/main/java  missing 
+http://blog.csdn.net/micro_hz/article/details/51713948
