@@ -26,3 +26,5 @@ http://www.mamicode.com/info-detail-1099515.html
 
 build path 中提示src/main/java  missing 
 http://blog.csdn.net/micro_hz/article/details/51713948
+
+第二种方法：这是最便利的一种。在项目上右键选择properties，然后点击java build path，在Librarys下，编辑JRE System Library，选择workspace default jre就可以了。
