@@ -881,3 +881,93 @@ hbasetest:usertabletest,,1480055681851.2ac186bb553c30ff60c7a2c149005ccd. 	ubuntu
 这个是代表什么呢？
 
 
+WALs作用：
+flush 'tablename'对其影响？
+
+hbase(main):007:0> list_namespace_tables 'hbase'
+TABLE                                                                           
+meta                                                                            
+namespace                                                                       
+2 row(s) in 0.0620 seconds
+
+hbase(main):008:0> scan 'hbase:namespace'
+ROW                   COLUMN+CELL                                               
+ default              column=info:d, timestamp=1477295044862, value=\x0A\x07defa
+                      ult                                                       
+ hbase                column=info:d, timestamp=1477295044915, value=\x0A\x05hbas
+                      e                                                         
+ hbasetest            column=info:d, timestamp=1480053260285, value=\x0A\x09hbas
+                      etest                                                     
+3 row(s) in 0.0690 seconds
+
+
+ROW                   COLUMN+CELL                                               
+ hbase:namespace,,147 column=info:regioninfo, timestamp=1477295044343, value={EN
+ 7295044031.ded780d9d CODED => ded780d9d120b462076e282e16b92c96, NAME => 'hbase:
+ 120b462076e282e16b92 namespace,,1477295044031.ded780d9d120b462076e282e16b92c96.
+ c96.                 ', STARTKEY => '', ENDKEY => ''}                          
+ hbase:namespace,,147 column=info:seqnumDuringOpen, timestamp=1480052617892, val
+ 7295044031.ded780d9d ue=\x00\x00\x00\x00\x00\x00\x00\x04                       
+ 120b462076e282e16b92                                                           
+ c96.                                                                           
+ hbase:namespace,,147 column=info:server, timestamp=1480052617892, value=ubuntu2
+ 7295044031.ded780d9d :60020                                                    
+ 120b462076e282e16b92                                                           
+ c96.                                                                           
+ hbase:namespace,,147 column=info:serverstartcode, timestamp=1480052617892, valu
+ 7295044031.ded780d9d e=1480052606134                                           
+ 120b462076e282e16b92                                                           
+ c96.                                                                           
+ hbasetest:usertablet column=info:regioninfo, timestamp=1480055682433, value={EN
+ est,,1480055681851.2 CODED => 2ac186bb553c30ff60c7a2c149005ccd, NAME => 'hbaset
+ ac186bb553c30ff60c7a est:usertabletest,,1480055681851.2ac186bb553c30ff60c7a2c14
+ 2c149005ccd.         9005ccd.', STARTKEY => '', ENDKEY => ''}                  
+ hbasetest:usertablet column=info:seqnumDuringOpen, timestamp=1480055682547, val
+ est,,1480055681851.2 ue=\x00\x00\x00\x00\x00\x00\x00\x01                       
+ ac186bb553c30ff60c7a                                                           
+ 2c149005ccd.                                                                   
+ hbasetest:usertablet column=info:server, timestamp=1480055682547, value=ubuntu2
+ est,,1480055681851.2 :60020                                                    
+ ac186bb553c30ff60c7a                                                           
+ 2c149005ccd.                                                                   
+ hbasetest:usertablet column=info:serverstartcode, timestamp=1480055682547, valu
+ est,,1480055681851.2 e=1480052606134                                           
+ ac186bb553c30ff60c7a                                                           
+ 2c149005ccd.                                                                   
+ users,,1480055765844 column=info:regioninfo, timestamp=1480055765971, value={EN
+ .de97069b569db34854a CODED => de97069b569db34854a871804d6eeeb9, NAME => 'users,
+ 871804d6eeeb9.       ,1480055765844.de97069b569db34854a871804d6eeeb9.', STARTKE
+                      Y => '', ENDKEY => ''}                                    
+ users,,1480055765844 column=info:seqnumDuringOpen, timestamp=1480055766064, val
+ .de97069b569db34854a ue=\x00\x00\x00\x00\x00\x00\x00\x01                       
+ 871804d6eeeb9.                                                                 
+ users,,1480055765844 column=info:server, timestamp=1480055766064, value=ubuntu2
+ .de97069b569db34854a :60020                                                    
+ 871804d6eeeb9.                                                                 
+ users,,1480055765844 column=info:serverstartcode, timestamp=1480055766064, valu
+ .de97069b569db34854a e=1480052606134                                           
+ 871804d6eeeb9.                                                                 
+ usertable,,147729583 column=info:regioninfo, timestamp=1477295835793, value={EN
+ 5509.98c8f3d04b8d70e CODED => 98c8f3d04b8d70e6ec7c5f5ba1a26ac3, NAME => 'userta
+ 6ec7c5f5ba1a26ac3.   ble,,1477295835509.98c8f3d04b8d70e6ec7c5f5ba1a26ac3.', STA
+                      RTKEY => '', ENDKEY => ''}                                
+ usertable,,147729583 column=info:seqnumDuringOpen, timestamp=1480052617939, val
+ 5509.98c8f3d04b8d70e ue=\x00\x00\x00\x00\x00\x00\x00\x05                       
+ 6ec7c5f5ba1a26ac3.                                                             
+ usertable,,147729583 column=info:server, timestamp=1480052617939, value=ubuntu2
+ 5509.98c8f3d04b8d70e :60020                                                    
+ 6ec7c5f5ba1a26ac3.                                                             
+ usertable,,147729583 column=info:serverstartcode, timestamp=1480052617939, valu
+ 5509.98c8f3d04b8d70e e=1480052606134                                           
+ 6ec7c5f5ba1a26ac3.                                                             
+4 row(s) in 0.1300 seconds
+
+
+而且通过zookeeper上查询的get /hbase/meta-region-server 
+再看regionserver是乱码：
+���‰‡ÿÿÿÿ
+4org.apache.hadoop.hbase.ipc.FatalConnectionExceptionEExpected HEADER=HBas but received HEADER=GET  from 10.211.55.12:52974(
+
+
+
+
