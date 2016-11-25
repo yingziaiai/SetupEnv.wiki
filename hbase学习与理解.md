@@ -863,7 +863,21 @@ usertable
 
 创建namespace的作用？
 如何查看zookeeper上关于hbase的信息？
+scan查询时可用COLUMN, 或者COLUMNS
+通过webUI可查到表的信息如：
+Table Regions
+Name	Region Server	Start Key	End Key	Requests
+hbasetest:usertabletest,,1480055681851.2ac186bb553c30ff60c7a2c149005ccd. 	ubuntu2:60020 			19
 
+在hadoop webUI目录下：
+根据hbase-site.xml:
+<property>
+<name>hbase.rootdir</name>
+<value>hdfs://ubuntu2:9000/hbase</value>
+</property>
 
+/hbase/data/hbasetest/usertabletest
+2ac186bb553c30ff60c7a2c149005ccd
+这个是代表什么呢？
 
 
