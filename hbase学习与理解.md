@@ -969,5 +969,10 @@ ROW                   COLUMN+CELL
 4org.apache.hadoop.hbase.ipc.FatalConnectionExceptionEExpected HEADER=HBas but received HEADER=GET  from 10.211.55.12:52974(
 
 
+但用http://ubuntu2:60030/rs-status
+又显示出regionserver的信息：
+RegionServer ubuntu2,60020,1480052606134
+
+
 
 
